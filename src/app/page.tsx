@@ -1,7 +1,7 @@
 import { Faq } from "@/components/faq";
 import { HomeStructuredData } from "@/components/structured-data";
 import { FeaturedProjectCarousel } from "@/components/featured-project-carousel";
-import { AgentRun } from "@/components/explainers/agent-run";
+import { AgentCore } from "@/components/explainers/agent-core";
 import { OrbMark } from "@/components/explainers/spark-orb";
 import { InquireModal } from "@/components/inquire-modal";
 import { PageBackdrop } from "@/components/page-backdrop";
@@ -122,7 +122,7 @@ export default function Home() {
             {/* What an agent does, as one job from start to finish. Follows
                 the copy on phones. */}
             <Reveal immediate delay={200} className="lg:col-span-6">
-              <AgentRun className="mx-auto max-w-[520px] lg:mr-0" />
+              <AgentCore className="mx-auto max-w-[460px] lg:mr-0" />
             </Reveal>
           </div>
         </section>
