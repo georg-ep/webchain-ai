@@ -51,25 +51,26 @@ export default function Home() {
                 <p className="flex items-center gap-4">
                   <span aria-hidden className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
                   <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-3">
-                    Applied AI consultancy · London &amp; Dubai
+                    Forward-deployed AI consultancy · London &amp; Dubai
                   </span>
                 </p>
               </Reveal>
 
-              {/* The H1 names the service in the words people search for; the
-                  spark word keeps the brand line ("systems that think"). */}
+              {/* The H1 names what we are in the words people search for: people,
+                  not a product. The spark word is how we work. */}
               <Reveal immediate delay={80}>
                 <h1 className="mt-8 text-balance font-display text-[2.5rem] font-light leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
-                  <span className="text-gradient">Custom AI agents that </span>
-                  <span className="text-spark">think</span>
-                  <span className="text-gradient">, built for your business.</span>
+                  <span className="text-gradient">AI consultants, </span>
+                  <span className="text-spark">embedded</span>
+                  <span className="text-gradient"> in your team.</span>
                 </h1>
               </Reveal>
 
               <Reveal immediate delay={160}>
                 <p className="mt-9 max-w-xl text-lg font-light leading-relaxed text-ink-2 md:text-xl">
-                  We work alongside your engineers to build AI agents and workflow automation,
-                  ship them to production and hand them over to your team.
+                  Our consultants sit with your engineers, find where AI pays off, then build and
+                  ship it: AI agents, automation and the systems around them. AI speeds up our
+                  work; a person stands behind every decision.
                 </p>
               </Reveal>
 
