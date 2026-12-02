@@ -8,7 +8,8 @@
  * visitors always see the whole picture.
  */
 
-.x-scene svg {
+/* Diagrams fill their box. Icons (lucide) keep the size they were given. */
+.x-scene svg:not(.lucide) {
   display: block;
   width: 100%;
   height: auto;
