@@ -44,7 +44,7 @@ export function SiteFooter() {
             <img
               src="/brand/large-ink.svg"
               alt="WebChain Studio"
-              width={202}
+              width={181}
               height={32}
               className="h-7 w-auto object-contain"
             />

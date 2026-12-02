@@ -144,7 +144,7 @@ export function SiteNav() {
             <img
               src="/brand/large-ink.svg"
               alt="WebChain Studio"
-              width={202}
+              width={181}
               height={32}
               className={cn(
                 "w-auto object-contain transition-all duration-500",
