@@ -229,18 +229,15 @@ export default function AutomationPage() {
         eyebrow="Done-for-you admin · UK businesses"
         title={
           <>
-            <span className="text-gradient">The repetitive admin in your job ad, </span>
-            <span className="text-spark">
-              done every day
-            </span>
-            <span className="text-gradient"> from next week, in your own systems.</span>
+            <span className="text-gradient">Finance and admin automation, </span>
+            <span className="whitespace-nowrap text-spark">done for you</span>
+            <span className="text-gradient"> every day.</span>
           </>
         }
         lede={
           <p>
-            Chasing invoices, posting supplier bills, keying in orders. We take that work off your
-            plate as a service, running on our own AI pipelines and wired into the tools you
-            already use.
+            Chasing invoices, posting supplier bills, keying in orders. We run that work for you
+            as a service, inside the tools you already use.
           </p>
         }
         actions={

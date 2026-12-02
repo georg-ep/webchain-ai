@@ -1,7 +1,7 @@
 import { Faq } from "@/components/faq";
 import { HomeStructuredData } from "@/components/structured-data";
 import { FeaturedProjectCarousel } from "@/components/featured-project-carousel";
-import { AgentLoop } from "@/components/explainers/agent-loop";
+import { AgentRun } from "@/components/explainers/agent-run";
 import { OrbMark } from "@/components/explainers/spark-orb";
 import { InquireModal } from "@/components/inquire-modal";
 import { PageBackdrop } from "@/components/page-backdrop";
@@ -48,33 +48,28 @@ export default function Home() {
           <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <Reveal immediate>
-                {/* The H1 carries the service and place for search; the slogan below
-                    keeps the display type but is not the page's heading. */}
-                <h1 className="flex items-center gap-4">
+                <p className="flex items-center gap-4">
                   <span aria-hidden className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
-                  <span className="font-mono text-[10px] font-normal uppercase tracking-[0.3em] text-ink-3">
-                    Custom AI agents &amp; automation · London &amp; Dubai
+                  <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-3">
+                    AI agent development · London &amp; Dubai
                   </span>
-                </h1>
+                </p>
               </Reveal>
 
+              {/* The H1 names the service in the words people search for; the
+                  spark word keeps the brand line ("systems that think"). */}
               <Reveal immediate delay={80}>
-                <p className="mt-8 text-balance font-display text-[2.5rem] font-light leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
-                  <span className="text-gradient">We build systems that </span>
-                  <span className="text-spark">
-                    think
-                  </span>
-                  <span className="text-gradient">,</span>
-                  <br />
-                  <span className="text-gradient">not just software that executes.</span>
-                </p>
+                <h1 className="mt-8 text-balance font-display text-[2.5rem] font-light leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
+                  <span className="text-gradient">Custom AI agents that </span>
+                  <span className="text-spark">think</span>
+                  <span className="text-gradient">, built for your business.</span>
+                </h1>
               </Reveal>
 
               <Reveal immediate delay={160}>
                 <p className="mt-9 max-w-xl text-lg font-light leading-relaxed text-ink-2 md:text-xl">
-                  WebChain Studio designs autonomous systems that handle the thinking, so your
-                  team can focus on the doing. Custom AI agents and architecture, engineered for
-                  real-world impact.
+                  We build AI agents and workflow automation that read, decide and act inside
+                  the tools you already use, with a person in the loop where it matters.
                 </p>
               </Reveal>
 
@@ -94,7 +89,7 @@ export default function Home() {
                     className="group inline-flex items-center gap-2.5 rounded-full border border-line-strong bg-surface-0 px-6 py-3.5 text-sm font-medium text-ink transition-all duration-500 [transition-timing-function:var(--ease-out-expo)] hover:-translate-y-0.5 hover:border-ink/30"
                     href="#projects"
                   >
-                    Explore Works
+                    See our work
                     <ArrowRight
                       className="h-3.5 w-3.5 transition-transform duration-500 group-hover:translate-x-1"
                       strokeWidth={1.5}
@@ -124,10 +119,10 @@ export default function Home() {
               </Reveal>
             </div>
 
-            {/* What "a system that thinks" means, drawn as the agent's loop.
-                Follows the copy on phones. */}
+            {/* What an agent does, as one job from start to finish. Follows
+                the copy on phones. */}
             <Reveal immediate delay={200} className="lg:col-span-6">
-              <AgentLoop />
+              <AgentRun className="mx-auto max-w-[520px] lg:mr-0" />
             </Reveal>
           </div>
         </section>
@@ -145,16 +140,14 @@ export default function Home() {
               <Reveal className="lg:col-span-5">
                 <SectionLabel>The Shift</SectionLabel>
                 <h2 className="mt-7 font-display text-3xl leading-[1.14] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-                  What changes when the{" "}
-                  <span className="text-ink-3">system does the thinking.</span>
+                  What changes when{" "}
+                  <span className="text-ink-3">AI agents handle the routine work.</span>
                 </h2>
               </Reveal>
               <Reveal delay={100} className="lg:col-span-6 lg:col-start-7 lg:self-end">
                 <p className="max-w-xl text-[15px] font-light leading-relaxed text-ink-2">
-                  Most operations stall in the same place: work arrives faster than people can
-                  route it, and anything unfamiliar waits for a human. Below is the same pipeline
-                  before and after we rebuild it — where the work stops today, and where it keeps
-                  moving once the system can reason for itself.
+                  Work arrives faster than people can sort it, so anything unusual waits. The
+                  same process, before and after we rebuild it.
                 </p>
               </Reveal>
             </div>
@@ -215,7 +208,7 @@ export default function Home() {
           <div className="relative mx-auto max-w-[1400px]">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
               <Reveal className="lg:col-span-4">
-                <SectionLabel>Manifesto</SectionLabel>
+                <SectionLabel>Principles</SectionLabel>
               </Reveal>
               <Reveal delay={80} className="lg:col-span-8">
                 <h2 id="principles-heading" className="max-w-3xl font-display text-3xl leading-[1.14] tracking-[-0.02em] text-ink md:text-[2.75rem]">
@@ -246,13 +239,13 @@ export default function Home() {
             <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
                 <Reveal>
-                  <SectionLabel>Methodology</SectionLabel>
+                  <SectionLabel>Process</SectionLabel>
                   <h2 id="process-heading" className="mt-7 font-display text-3xl tracking-[-0.02em] text-ink md:text-4xl">
                     How we build AI agents
                   </h2>
                   <p className="mt-6 max-w-sm text-sm font-light leading-relaxed text-ink-3">
-                    We don&apos;t just prompt and pray. Our engineering process treats AI components
-                    with the same scientific rigor as traditional distributed systems.
+                    Four steps. Each one is tested before the next begins, so nothing reaches
+                    your team unproven.
                   </p>
 
                   {/* Phase rail: four steps, drawn rather than spelled out */}
@@ -303,8 +296,7 @@ export default function Home() {
                     Before you <span className="text-ink-3">book the call.</span>
                   </h2>
                   <p className="mt-6 max-w-sm text-sm font-light leading-relaxed text-ink-3">
-                    The questions every serious operator asks us first — answered straight, so the
-                    thirty minutes we spend together go to your systems, not our sales script.
+                    Straight answers to what we get asked first.
                   </p>
                 </Reveal>
               </div>
@@ -328,14 +320,14 @@ export default function Home() {
           <Reveal className="relative mx-auto max-w-4xl">
             <OrbMark className="mx-auto mb-8" />
             <h2 className="font-display text-4xl leading-[1.08] tracking-[-0.03em] text-ink md:text-6xl lg:text-7xl">
-              <span className="text-gradient">Ready to architect the</span>
+              <span className="text-gradient">Ready to put AI agents</span>{" "}
               <br />
-              <span className="text-ink-3">intelligent layer?</span>
+              <span className="text-ink-3">to work?</span>
             </h2>
 
             <p className="mx-auto mt-8 max-w-md text-lg font-light leading-relaxed text-ink-2">
-              Thirty minutes. We map which of your workflows can run without you — and tell you if
-              they can&apos;t.
+              Thirty minutes. We map which of your workflows an agent can run, and tell you
+              straight if it can&apos;t.
             </p>
 
             <div className="mt-12 flex flex-col items-center gap-8">

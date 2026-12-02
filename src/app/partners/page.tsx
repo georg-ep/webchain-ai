@@ -144,7 +144,7 @@ export default function PartnersPage() {
         audience="Digital, web and marketing agencies"
       />
       <OfferHero
-        eyebrow="White-label partners · UK agencies"
+        eyebrow="White-label AI development · UK agencies"
         title={
           <>
             <span className="text-gradient">Your clients want AI. </span>
@@ -156,9 +156,9 @@ export default function PartnersPage() {
         }
         lede={
           <p>
-            WebChain Studio is the AI and development team behind web, marketing and HubSpot
-            agencies. Your clients keep asking for agents, automations and integrations. We build
-            them, you deliver them as your own, and the client relationship stays yours.
+            We are the AI development team behind web, marketing and HubSpot agencies. We build
+            the agents, automations and integrations your clients ask for. You deliver them as
+            your own.
           </p>
         }
         actions={

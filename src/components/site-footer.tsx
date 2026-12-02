@@ -5,10 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 const EXPLORE_LINKS = [
-  { href: "/#projects", label: "Selected Works" },
+  { href: "/#projects", label: "Our work" },
   { href: "/work", label: "Case Studies" },
-  { href: "/#principles", label: "Manifesto" },
-  { href: "/#process", label: "Methodology" },
+  { href: "/#principles", label: "Principles" },
+  { href: "/#process", label: "Process" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#contact", label: "Book a Call" },
 ];

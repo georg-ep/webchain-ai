@@ -14,30 +14,30 @@ export const faqItems: FaqItem[] = [
     id: "what-we-build",
     question: "What does WebChain Studio actually build?",
     answer:
-      "WebChain Studio builds custom AI agents and autonomous systems: workflow automation that routes and executes work on its own, LLM integrations wired into your existing stack, and decision engines with deterministic guardrails. Everything is engineered for production — evaluated, monitored, and owned by you — not a thin wrapper around a chat window.",
+      "WebChain Studio builds custom AI agents and workflow automation: systems that read what comes in, decide what to do and act inside your existing tools, plus LLM integrations for the software you already run. Everything is built for production, tested, monitored and owned by you.",
   },
   {
     id: "intro-call",
     question: "What happens on the intro call?",
     answer:
-      "Thirty minutes, no pitch deck. We map where work currently stalls in your operation, identify which decisions can run autonomously, and tell you honestly whether AI creates leverage there or whether plain software is the better tool. You leave with a clear picture either way.",
+      "Thirty minutes, no pitch deck. We map where work stalls in your operation, pick out what an AI agent could run on its own, and tell you honestly whether AI or plain software is the better fix. You leave with a clear picture either way.",
   },
   {
     id: "speed",
-    question: "How fast can we ship?",
+    question: "How long does it take to build an AI agent?",
     answer:
-      "Cognitive mapping and a working prototype come first, in weeks not quarters. We iterate against golden datasets until output quality is proven, then harden with guardrails and adversarial testing before anything touches production. Speed comes from scoping tightly, not from skipping evaluation.",
+      "A working prototype comes first, in weeks rather than quarters. We test it against known answers until the quality is proven, then add guardrails before anything goes live. The speed comes from tight scoping, not from skipping testing.",
   },
   {
     id: "team",
     question: "Do we need an in-house AI team to run this?",
     answer:
-      "No. Systems are delivered documented, monitored, and designed to run without babysitting — that is the entire point of building autonomy in. When you want ongoing evolution, we stay engaged; when you want to take over, your engineers inherit a codebase built like traditional distributed software, not a research notebook.",
+      "No. Systems are delivered documented and monitored, and are built to run without babysitting. We can stay on to keep improving them, or hand over a codebase your own engineers can maintain like any other software.",
   },
   {
     id: "pricing",
-    question: "How is an engagement priced?",
+    question: "How much does a custom AI agent cost?",
     answer:
-      "Fixed-scope phases, priced after the initial call once we understand the terrain. You commit to one phase at a time — starting with cognitive mapping — so you see evidence before you fund the build. No open-ended retainers to get started.",
+      "Each phase has a fixed scope and a fixed price, quoted after the first call. You commit to one phase at a time, starting with mapping the work, so you see evidence before you fund the build. There is no open-ended retainer to get started.",
   },
 ];

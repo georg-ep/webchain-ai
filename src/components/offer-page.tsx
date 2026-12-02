@@ -359,7 +359,7 @@ export function OfferCta({
         <Reveal className="relative mx-auto max-w-4xl">
           <OrbMark className="mx-auto mb-8" />
           <h2 className="font-display text-4xl leading-[1.08] tracking-[-0.03em] text-ink md:text-6xl">
-            <span className="text-gradient">{title}</span>
+            <span className="text-gradient">{title}</span>{" "}
             <br />
             <span className="text-ink-3">{muted}</span>
           </h2>

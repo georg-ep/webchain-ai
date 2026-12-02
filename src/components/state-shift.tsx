@@ -3,15 +3,15 @@ import { FaultDiagram, FlowDiagram } from "@/components/system-diagram";
 import { cn } from "@/lib/utils";
 
 const BEFORE_POINTS = [
-  "High-leverage decisions trapped in Slack",
-  "Engineers babysitting brittle automations",
-  "Every edge case becoming a meeting",
+  "Decisions wait in someone's inbox",
+  "People babysit fragile automations",
+  "Every exception becomes a meeting",
 ];
 
 const AFTER_POINTS = [
-  "Decisions executed at machine speed",
-  "Systems reason through unfamiliar inputs",
-  "Edge cases handled without escalation",
+  "Routine decisions made in seconds",
+  "Unfamiliar inputs handled, not dropped",
+  "Exceptions resolved, or sent to a person",
 ];
 
 /**

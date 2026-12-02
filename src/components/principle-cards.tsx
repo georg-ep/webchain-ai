@@ -7,20 +7,20 @@ import { TiltCard } from "@/components/tilt-card";
 const PRINCIPLES = [
   {
     index: "001",
-    title: "Deterministic Core",
-    body: "Fixed rules for anything that must be exact. Same input, same answer, every time.",
+    title: "Rules where it must be exact",
+    body: "Fixed rules for anything that has to be right. Same input, same answer, every time.",
     Scene: RulesScene,
   },
   {
     index: "002",
-    title: "Probabilistic Edge",
-    body: "Models for the messy parts rules can't handle: reading, sorting, drafting.",
+    title: "AI for the messy parts",
+    body: "Models do what rules can't: reading, sorting and drafting.",
     Scene: ModelScene,
   },
   {
     index: "003",
-    title: "Human Agency",
-    body: "Below the confidence bar, it asks a person. You keep the calls that matter.",
+    title: "A person for the big calls",
+    body: "When it isn't confident, it asks. You keep the decisions that matter.",
     Scene: HumanScene,
   },
 ] as const;

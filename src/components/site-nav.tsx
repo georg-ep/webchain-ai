@@ -22,9 +22,9 @@ const hashOf = (href: string) => href.slice(href.indexOf("#"));
 /** Every stop shown on the header progress rail, in scroll order. */
 const PROGRESS_SECTIONS = [
   { id: "shift", label: "The Shift" },
-  { id: "projects", label: "Works" },
-  { id: "principles", label: "Manifesto" },
-  { id: "process", label: "Method" },
+  { id: "projects", label: "Work" },
+  { id: "principles", label: "Principles" },
+  { id: "process", label: "Process" },
   { id: "faq", label: "FAQ" },
   { id: "contact", label: "Contact" },
 ];
