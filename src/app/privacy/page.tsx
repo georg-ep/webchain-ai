@@ -9,7 +9,7 @@ const CONTACT = siteConfig.email ?? "the contact address in the site footer";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How WebChain Labs collects, uses and protects your data when you visit this website or get in touch about an engagement.",
+    "How WebChain Studio collects, uses and protects your data when you visit this website or get in touch about an engagement.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -25,8 +25,10 @@ export default function PrivacyPage() {
           heading: "Who is responsible",
           body: (
             <p>
-              WebChain Labs (&ldquo;we&rdquo;, &ldquo;us&rdquo;), operating from Dubai and London,
-              is the controller of personal data collected through this website. Contact:{" "}
+              WebChain Studio is a trading name of WebChain Labs Ltd, a company registered in
+              England and Wales (company number 15919896), registered office 71-75 Shelton
+              Street, London WC2H 9JQ. WebChain Labs Ltd (&ldquo;we&rdquo;, &ldquo;us&rdquo;), operating from Dubai and
+              London, is the controller of personal data collected through this website. Contact:{" "}
               {CONTACT}.
             </p>
           ),

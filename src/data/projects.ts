@@ -16,7 +16,7 @@ export const selectedWorks: Project[] = [
     title: "Pixor",
     description:
       "Autonomous content production system that plans, generates, edits, and publishes media across platforms without human coordination.",
-    image: "/projects/pixor.png",
+    image: "/projects/pixor.webp",
     url: "https://pixor.media",
     tags: ["Autonomous Systems", "Content"],
     achievements: [
@@ -30,7 +30,7 @@ export const selectedWorks: Project[] = [
     title: "Oxium",
     description:
       "Self-directed trading and liquidity system that executes market decisions continuously without manual intervention.",
-    image: "/projects/oxium.png",
+    image: "/projects/oxium.webp",
     url: "https://app.oxium.xyz",
     tags: ["Autonomous Finance", "DeFi"],
     achievements: [
@@ -44,7 +44,7 @@ export const selectedWorks: Project[] = [
     title: "Solar Systems",
     description:
       "Energy optimization system that monitors, predicts, and corrects infrastructure behavior without operator involvement.",
-    image: "/projects/solar.png",
+    image: "/projects/solar.webp",
     url: "https://solar-bywebchain.vercel.app/",
     tags: ["Autonomous Ops", "Energy"],
     achievements: [
@@ -58,7 +58,7 @@ export const selectedWorks: Project[] = [
     title: "Database Manager",
     description:
       "Self-managing data infrastructure that optimizes queries, adapts schemas, and maintains uptime without human tuning.",
-    image: "/projects/database.png",
+    image: "/projects/database.webp",
     url: "https://database-bywebchain.vercel.app/",
     tags: ["Autonomous Infrastructure"],
     achievements: [
@@ -72,7 +72,7 @@ export const selectedWorks: Project[] = [
     title: "Vogue Fashion",
     description:
       "Commerce system that dynamically adjusts inventory, pricing, and recommendations based on real-time demand signals.",
-    image: "/projects/vogue-fashion.png",
+    image: "/projects/vogue-fashion.webp",
     url: "#",
     tags: ["Autonomous Commerce"],
     achievements: [
@@ -86,7 +86,7 @@ export const selectedWorks: Project[] = [
     title: "Stellar",
     description:
       "Self-defending API security system that detects, evaluates, and mitigates threats without human escalation.",
-    image: "/projects/stellar.png",
+    image: "/projects/stellar.webp",
     url: "https://stellar-bywebchain.vercel.app/",
     tags: ["Autonomous Security"],
     achievements: [
@@ -100,7 +100,7 @@ export const selectedWorks: Project[] = [
     title: "Porchlight",
     description:
       "Property search system that queries Rightmove, Zoopla, SpareRoom and OpenRent at once and merges every listing into one normalised feed.",
-    image: "/projects/porchlight.jpg",
+    image: "/projects/porchlight.webp",
     url: "https://property.webchain.studio",
     tags: ["Data Aggregation", "Property"],
     achievements: [

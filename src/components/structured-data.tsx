@@ -19,7 +19,13 @@ const organization = {
   // dataset and agencies that share the name in search results.
   alternateName: siteConfig.alternateNames,
   url: siteConfig.url,
-  logo: `${siteConfig.url}/brand/large.svg`,
+  // Google wants a square raster of at least 112x112 on a solid background.
+  logo: {
+    "@type": "ImageObject",
+    url: `${siteConfig.url}/brand/logo-512.png`,
+    width: 512,
+    height: 512,
+  },
   image: `${siteConfig.url}/opengraph-image`,
   description:
     "WebChain Studio is an AI systems studio that designs and builds custom AI agents, workflow automation and autonomous software, so businesses can automate the decisions their teams currently make by hand.",
@@ -31,8 +37,8 @@ const organization = {
     { "@type": "Place", name: "United Kingdom" },
   ],
   address: [
+    { "@type": "PostalAddress", ...siteConfig.registeredOffice },
     { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
-    { "@type": "PostalAddress", addressLocality: "London", addressCountry: "GB" },
   ],
   knowsAbout: [
     "AI automation",
@@ -51,7 +57,12 @@ const organization = {
     availableLanguage: ["English"],
   },
   // Only profiles that actually exist: dead sameAs entries are a negative signal.
-  sameAs: Object.values(siteConfig.links),
+  sameAs: siteConfig.profiles,
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: "Companies House",
+    value: siteConfig.companyNumber,
+  },
 };
 
 const website = {

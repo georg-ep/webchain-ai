@@ -45,16 +45,18 @@ export default function Home() {
           <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <Reveal>
-                <div className="flex items-center gap-4">
-                  <span className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
-                  <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-3">
-                    AI Systems Studio · Est. 2024
+                {/* The H1 carries the service and place for search; the slogan below
+                    keeps the display type but is not the page's heading. */}
+                <h1 className="flex items-center gap-4">
+                  <span aria-hidden className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
+                  <span className="font-mono text-[10px] font-normal uppercase tracking-[0.3em] text-ink-3">
+                    Custom AI agents &amp; automation · London &amp; Dubai
                   </span>
-                </div>
+                </h1>
               </Reveal>
 
               <Reveal delay={80}>
-                <h1 className="mt-8 text-balance font-display text-[2.5rem] leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
+                <p className="mt-8 text-balance font-display text-[2.5rem] font-light leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
                   <span className="text-gradient">We build systems that </span>
                   <span className="text-spark">
                     think
@@ -62,7 +64,7 @@ export default function Home() {
                   <span className="text-gradient">,</span>
                   <br />
                   <span className="text-gradient">not just software that executes.</span>
-                </h1>
+                </p>
               </Reveal>
 
               <Reveal delay={160}>

@@ -43,9 +43,9 @@ export function SiteFooter() {
           <div className="col-span-2 md:col-span-4">
             <img
               src="/brand/large-ink.svg"
-              alt="WebChain Labs"
-              width={127}
-              height={17}
+              alt="WebChain Studio"
+              width={202}
+              height={32}
               className="h-7 w-auto object-contain"
             />
             <p className="mt-8 max-w-xs text-xs font-light leading-relaxed text-ink-3">
@@ -146,7 +146,7 @@ export function SiteFooter() {
 
         <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-line pt-8 md:flex-row">
           <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-4">
-            © 2026 WebChain Labs Inc.
+            © 2026 WebChain Labs Ltd · Registered in England &amp; Wales No. 15919896
           </p>
           <div className="flex gap-8 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-4">
             <Link href="/privacy" className="transition-colors hover:text-ink">

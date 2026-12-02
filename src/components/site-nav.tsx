@@ -140,12 +140,12 @@ export function SiteNav() {
             scrolled ? "h-18" : "h-24",
           )}
         >
-          <Link href="/#top" className="flex items-center" aria-label="WebChain Labs, back to top">
+          <Link href="/#top" className="flex items-center" aria-label="WebChain Studio, back to top">
             <img
               src="/brand/large-ink.svg"
-              alt="WebChain Labs"
-              width={127}
-              height={17}
+              alt="WebChain Studio"
+              width={202}
+              height={32}
               className={cn(
                 "w-auto object-contain transition-all duration-500",
                 scrolled ? "h-6" : "h-7",

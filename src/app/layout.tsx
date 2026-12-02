@@ -28,7 +28,7 @@ const geistMono = Geist_Mono({
 // Short enough to survive a browser tab and a search result without
 // truncation: brand first, then the service keywords. "Studio" lives in the
 // brand itself, so the descriptor spends its characters on services.
-const TITLE = "WebChain Studio | Custom AI Agents & Autonomous Systems";
+const TITLE = "WebChain Studio | Custom AI Agents & Automation, London & Dubai";
 const DESCRIPTION =
   "WebChain Studio engineers custom AI agents, workflow automation and autonomous software for production. Dubai & London. Book a free architecture call.";
 
@@ -88,11 +88,6 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     creator: "@webchainceo",
     site: "@webchainceo",
-  },
-  icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/favicon.ico",
   },
   manifest: "/site.webmanifest",
 };

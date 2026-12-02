@@ -76,6 +76,10 @@ export function FeaturedProjectCarousel() {
                   key={project.id}
                   src={project.image}
                   alt={`${project.title} — ${project.description}`}
+                  width={1600}
+                  height={890}
+                  loading="lazy"
+                  decoding="async"
                   className={cn(
                     "absolute inset-0 h-full w-full object-cover object-top transition-all duration-1000 [transition-timing-function:var(--ease-out-expo)]",
                     index === currentIndex

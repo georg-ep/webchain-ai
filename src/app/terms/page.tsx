@@ -9,7 +9,7 @@ const CONTACT = siteConfig.email ?? "the contact address in the site footer";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The terms that govern your use of the WebChain Labs website and our engagements for AI automation and autonomous system development.",
+    "The terms that govern your use of the WebChain Studio website and our engagements for AI automation and autonomous system development.",
   alternates: { canonical: "/terms" },
 };
 
@@ -18,15 +18,16 @@ export default function TermsPage() {
     <LegalPage
       label="Legal"
       title="Terms of Service"
-      updated="13 August 2026"
-      intro="These terms govern your use of the WebChain Labs website and, unless superseded by a signed agreement, form the baseline for our client engagements. By using this site or engaging our services you accept them. If a statement of work or master services agreement exists between us, that document prevails wherever the two conflict."
+      updated="2 December 2026"
+      intro="These terms govern your use of the WebChain Studio website and, unless superseded by a signed agreement, form the baseline for our client engagements. By using this site or engaging our services you accept them. If a statement of work or master services agreement exists between us, that document prevails wherever the two conflict."
       sections={[
         {
           heading: "Who we are",
           body: (
             <p>
-              WebChain Labs (&ldquo;WebChain&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) designs
-              and engineers custom AI agents and autonomous systems, operating from Dubai and
+              WebChain Studio is a trading name of WebChain Labs Ltd, a company registered in
+              England and Wales (company number 15919896), registered office 71-75 Shelton
+              Street, London WC2H 9JQ. WebChain (&ldquo;we&rdquo;, &ldquo;us&rdquo;) designs and engineers custom AI agents and autonomous systems, operating from Dubai and
               London. You can reach us at {CONTACT}.
             </p>
           ),
@@ -81,7 +82,7 @@ export default function TermsPage() {
                 perpetual, non-exclusive licence to use them as embedded in your deliverables.
               </p>
               <p>
-                The WebChain Labs name, brand and the content of this website remain our property
+                The WebChain Studio name, brand and the content of this website remain our property
                 and may not be reproduced without permission.
               </p>
             </>

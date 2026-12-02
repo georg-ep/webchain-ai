@@ -16,13 +16,21 @@ const SITE_URL =
 export const siteConfig = {
   /** Public-facing brand. The registered company stays `legalName` below. */
   name: "WebChain Studio",
-  legalName: "WebChain Labs Inc.",
+  /** The registered company behind the brand (Companies House). */
+  legalName: "WebChain Labs Ltd",
+  companyNumber: "15919896",
+  registeredOffice: {
+    streetAddress: "71-75 Shelton Street",
+    addressLocality: "London",
+    postalCode: "WC2H 9JQ",
+    addressCountry: "GB",
+  },
   /**
    * Alternate spellings people (and Google's entity graph) use for the brand.
    * Fed into structured data so the Knowledge Graph can reconcile "WebChain",
    * "WebChain Labs" and "WebChain Studio" as one organisation.
    */
-  alternateNames: ["WebChain", "WebChain Labs"],
+  alternateNames: ["WebChain", "WebChain Labs", "WebChain Labs Ltd"],
   description:
     "WebChain Studio engineers custom AI agents, workflow automation and autonomous software.",
   url: SITE_URL,
@@ -35,4 +43,13 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/company/web-chain/",
     discord: "https://discord.gg/JwnQsKkk",
   },
+  /**
+   * Official brand profiles for structured data `sameAs`. Personal handles and
+   * expiring invite links stay out: they do not identify the organisation.
+   */
+  profiles: [
+    "https://www.linkedin.com/company/web-chain/",
+    "https://x.com/webchainceo",
+    "https://www.instagram.com/webchainstudio",
+  ],
 };
