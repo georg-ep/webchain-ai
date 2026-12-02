@@ -39,9 +39,7 @@ export const siteConfig = {
   links: {
     twitter: "https://x.com/webchainceo",
     instagram: "https://www.instagram.com/webchainstudio",
-    telegram: "https://t.me/georg_ep",
     linkedin: "https://www.linkedin.com/company/web-chain/",
-    discord: "https://discord.gg/JwnQsKkk",
   },
   /**
    * Official brand profiles for structured data `sameAs`. Personal handles and

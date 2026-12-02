@@ -2,7 +2,7 @@
 
 import { selectedWorks } from "@/data/projects";
 import { cn } from "@/lib/utils";
-import { ArrowUpRight, Check, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -19,15 +19,15 @@ export function FeaturedProjectCarousel() {
   // loading would fetch all of them at once. Mount only the slides shown so
   // far plus the next one, fetched ahead so the crossfade never waits.
   const [mounted, setMounted] = useState<ReadonlySet<number>>(() => new Set([0, 1]));
-  useEffect(() => {
-    const next = (currentIndex + 1) % selectedWorks.length;
-    setMounted((prev) =>
-      prev.has(currentIndex) && prev.has(next) ? prev : new Set([...prev, currentIndex, next]),
-    );
-  }, [currentIndex]);
 
   const goTo = useCallback((index: number) => {
-    setCurrentIndex((index + selectedWorks.length) % selectedWorks.length);
+    const count = selectedWorks.length;
+    const target = (index + count) % count;
+    const next = (target + 1) % count;
+    setCurrentIndex(target);
+    setMounted((prev) =>
+      prev.has(target) && prev.has(next) ? prev : new Set([...prev, target, next]),
+    );
     setProgress(0);
   }, []);
 
@@ -176,11 +176,22 @@ export function FeaturedProjectCarousel() {
               ))}
             </ul>
 
+            <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <Link
+              href={`/work/${currentProject.id}`}
+              className="group/case inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.22em] text-surface-0 transition-transform duration-300 hover:-translate-y-0.5"
+            >
+              Read case study
+              <ArrowRight
+                className="h-3.5 w-3.5 transition-transform duration-300 group-hover/case:translate-x-0.5"
+                strokeWidth={1.5}
+              />
+            </Link>
             {currentProject.url !== "#" && (
               <Link
                 href={currentProject.url}
                 target="_blank"
-                className="group/link mt-8 inline-flex items-center gap-2 border-b border-line pb-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+                className="group/link inline-flex items-center gap-2 border-b border-line pb-1 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
               >
                 View Site
                 <ArrowUpRight
@@ -189,6 +200,7 @@ export function FeaturedProjectCarousel() {
                 />
               </Link>
             )}
+            </div>
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import { siteConfig } from "@/config/site";
+import { caseStudies, type CaseStudy } from "@/data/case-studies";
 import { faqItems } from "@/data/faq";
 
 /**
@@ -210,6 +211,84 @@ export function OfferStructuredData({
             { "@type": "ListItem", position: 2, name, item: url },
           ],
         },
+      ]}
+    />
+  );
+}
+
+const breadcrumbs = (trail: { name: string; path: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [{ name: siteConfig.name, path: "" }, ...trail].map(({ name, path }, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name,
+    item: `${siteConfig.url}${path}`,
+  })),
+});
+
+/** /work: the case studies as an ordered list, plus the breadcrumb. */
+export function WorkIndexStructuredData() {
+  return (
+    <JsonLd
+      data={[
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": `${siteConfig.url}/work#page`,
+          name: "Case studies",
+          url: `${siteConfig.url}/work`,
+          isPartOf: { "@id": `${siteConfig.url}/#website` },
+          mainEntity: {
+            "@type": "ItemList",
+            itemListElement: caseStudies.map(({ slug, title }, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: title,
+              url: `${siteConfig.url}/work/${slug}`,
+            })),
+          },
+        },
+        breadcrumbs([{ name: "Work", path: "/work" }]),
+      ]}
+    />
+  );
+}
+
+/**
+ * One case study: the page, the product it describes (credited to the studio)
+ * and the breadcrumb. Only facts shown on the page go in here.
+ */
+export function CaseStudyStructuredData({ study }: { study: CaseStudy }) {
+  const url = `${siteConfig.url}/work/${study.slug}`;
+  return (
+    <JsonLd
+      data={[
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": `${url}#page`,
+          url,
+          name: `${study.title}: ${study.headline}`,
+          description: study.metaDescription,
+          inLanguage: "en-GB",
+          isPartOf: { "@id": `${siteConfig.url}/#website` },
+          primaryImageOfPage: `${siteConfig.url}${study.image}`,
+          about: {
+            "@type": "CreativeWork",
+            name: study.title,
+            description: study.description,
+            image: `${siteConfig.url}${study.image}`,
+            genre: study.sector,
+            keywords: study.tags.join(", "),
+            creator: { "@id": `${siteConfig.url}/#organization` },
+            ...(study.url !== "#" ? { url: study.url } : {}),
+          },
+        },
+        breadcrumbs([
+          { name: "Work", path: "/work" },
+          { name: study.title, path: `/work/${study.slug}` },
+        ]),
       ]}
     />
   );

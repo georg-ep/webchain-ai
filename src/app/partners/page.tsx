@@ -364,8 +364,7 @@ export default function PartnersPage() {
               <Reveal key={project.id} delay={i * 90} className="h-full">
                 {project.url !== "#" ? (
                   <Link
-                    href={project.url}
-                    target="_blank"
+                    href={`/work/${project.id}`}
                     className="panel panel-hover group flex h-full flex-col overflow-hidden rounded-2xl p-2"
                   >
                     {card}

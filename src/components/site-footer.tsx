@@ -6,6 +6,7 @@ import Link from "next/link";
 
 const EXPLORE_LINKS = [
   { href: "/#projects", label: "Selected Works" },
+  { href: "/work", label: "Case Studies" },
   { href: "/#principles", label: "Manifesto" },
   { href: "/#process", label: "Methodology" },
   { href: "/#faq", label: "FAQ" },

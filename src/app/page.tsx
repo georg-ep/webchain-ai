@@ -15,6 +15,7 @@ import { SiteNav } from "@/components/site-nav";
 import { StateShift } from "@/components/state-shift";
 import { SiteFooter } from "@/components/site-footer";
 import { siteConfig } from "@/config/site";
+import { selectedWorks } from "@/data/projects";
 import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -179,13 +180,13 @@ export default function Home() {
             <Reveal>
               <div className="flex flex-wrap items-end justify-between gap-6 border-b border-line pb-10">
                 <h2 className="font-display text-4xl tracking-[-0.03em] text-ink md:text-6xl">
-                  Selected Works
+                  AI systems we&apos;ve shipped
                 </h2>
                 <Link
                   className="group hidden items-center gap-2 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-3 transition-colors hover:text-ink md:inline-flex"
-                  href="#"
+                  href="/work"
                 >
-                  Archive (14)
+                  All work ({selectedWorks.length})
                   <ArrowRight
                     className="h-3.5 w-3.5 transition-transform duration-500 group-hover:translate-x-1"
                     strokeWidth={1.5}
@@ -247,7 +248,7 @@ export default function Home() {
                 <Reveal>
                   <SectionLabel>Methodology</SectionLabel>
                   <h2 id="process-heading" className="mt-7 font-display text-3xl tracking-[-0.02em] text-ink md:text-4xl">
-                    Rigorous Evaluation
+                    How we build AI agents
                   </h2>
                   <p className="mt-6 max-w-sm text-sm font-light leading-relaxed text-ink-3">
                     We don&apos;t just prompt and pray. Our engineering process treats AI components
