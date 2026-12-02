@@ -28,8 +28,8 @@ export default function PrivacyPage() {
     <LegalPage
       label="Legal"
       title="Privacy Policy"
-      updated="13 August 2026"
-      intro="This policy explains what we collect when you visit webchain.ai or contact us, why we collect it, and the choices you have. The short version: we collect the minimum we need to respond to you and understand how the site is used, we don't sell personal data, and you can ask us at any time to show or delete what we hold."
+      updated="2 December 2026"
+      intro="This policy explains what we collect when you visit webchain.studio or contact us, why we collect it, and the choices you have. The short version: we collect the minimum we need to respond to you and understand how the site is used, we don't sell personal data, and you can ask us at any time to show or delete what we hold."
       sections={[
         {
           heading: "Who is responsible",

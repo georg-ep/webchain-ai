@@ -11,7 +11,7 @@ const SITE_URL =
   // previews still emit the production canonical rather than a build URL.
   (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "https://webchain.ai");
+    : "https://www.webchain.studio");
 
 export const siteConfig = {
   /** Public-facing brand. The registered company stays `legalName` below. */
