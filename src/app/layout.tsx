@@ -28,7 +28,7 @@ const geistMono = Geist_Mono({
 // Short enough to survive a browser tab and a search result without
 // truncation: brand first, then the service keywords. "Studio" lives in the
 // brand itself, so the descriptor spends its characters on services.
-const TITLE = "WebChain Studio | AI Consultancy & Custom AI Agents, London & Dubai";
+const TITLE = "WebChain Studio | AI Consultancy & Custom AI Agents";
 const DESCRIPTION =
   "WebChain Studio is a forward-deployed AI consultancy. Our consultants embed with your team to build and ship AI agents and automation. London & Dubai.";
 
