@@ -76,7 +76,7 @@ export const metadata: Metadata = {
   // which produce a real 1200x630 PNG. Crawlers do not render SVG.
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_GB",
     url: siteConfig.url,
     siteName: siteConfig.name,
     title: TITLE,

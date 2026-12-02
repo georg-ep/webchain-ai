@@ -15,6 +15,16 @@ export function FeaturedProjectCarousel() {
   const [isPaused, setIsPaused] = useState(false);
   const [isInView, setIsInView] = useState(false);
   const carouselRef = useRef<HTMLDivElement>(null);
+  // Slides stack in one frame, so every <img> counts as on screen and lazy
+  // loading would fetch all of them at once. Mount only the slides shown so
+  // far plus the next one, fetched ahead so the crossfade never waits.
+  const [mounted, setMounted] = useState<ReadonlySet<number>>(() => new Set([0, 1]));
+  useEffect(() => {
+    const next = (currentIndex + 1) % selectedWorks.length;
+    setMounted((prev) =>
+      prev.has(currentIndex) && prev.has(next) ? prev : new Set([...prev, currentIndex, next]),
+    );
+  }, [currentIndex]);
 
   const goTo = useCallback((index: number) => {
     setCurrentIndex((index + selectedWorks.length) % selectedWorks.length);
@@ -71,7 +81,7 @@ export function FeaturedProjectCarousel() {
         <div className="lg:col-span-7">
           <div className="panel group relative aspect-[4/3] overflow-hidden rounded-2xl p-2">
             <div className="relative h-full w-full overflow-hidden rounded-xl bg-surface-0">
-              {selectedWorks.map((project, index) => (
+              {selectedWorks.map((project, index) => mounted.has(index) && (
                 <img
                   key={project.id}
                   src={project.image}

@@ -11,6 +11,16 @@ export const metadata: Metadata = {
   description:
     "The terms that govern your use of the WebChain Studio website and our engagements for AI automation and autonomous system development.",
   alternates: { canonical: "/terms" },
+  // Page-level openGraph so shares of this URL describe this page, not the home page.
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: "/terms",
+    siteName: "WebChain Studio",
+    title: "Terms of Service | WebChain Studio",
+    // Setting openGraph here drops the inherited file-based card, so name it.
+    images: ["/opengraph-image"],
+  },
 };
 
 export default function TermsPage() {

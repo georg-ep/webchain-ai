@@ -144,15 +144,73 @@ const faq = {
   })),
 };
 
-export function StructuredData() {
-  const payload = [organization, website, service, faq];
-
+function JsonLd({ data }: { data: object[] }) {
   return (
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(payload).replace(/</g, "\\u003c"),
+        __html: JSON.stringify(data).replace(/</g, "\\u003c"),
       }}
+    />
+  );
+}
+
+/** Site-wide: who we are and the site itself. Rendered once in the root layout. */
+export function StructuredData() {
+  return <JsonLd data={[organization, website]} />;
+}
+
+/**
+ * Home page only: the studio's service and the FAQ. Structured data has to
+ * describe what is visible on the page it sits on, so the FAQPage must not
+ * ride along to /privacy or /partners.
+ */
+export function HomeStructuredData() {
+  return <JsonLd data={[service, faq]} />;
+}
+
+/** A landing page's own service, plus its breadcrumb trail back to home. */
+export function OfferStructuredData({
+  path,
+  name,
+  serviceType,
+  description,
+  audience,
+}: {
+  path: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  audience: string;
+}) {
+  const url = `${siteConfig.url}${path}`;
+  return (
+    <JsonLd
+      data={[
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "@id": `${url}#service`,
+          name,
+          serviceType,
+          description,
+          url,
+          provider: { "@id": `${siteConfig.url}/#organization` },
+          areaServed: [
+            { "@type": "Country", name: "United Kingdom" },
+            { "@type": "Country", name: "United Arab Emirates" },
+          ],
+          audience: { "@type": "BusinessAudience", audienceType: audience },
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: siteConfig.name, item: siteConfig.url },
+            { "@type": "ListItem", position: 2, name, item: url },
+          ],
+        },
+      ]}
     />
   );
 }

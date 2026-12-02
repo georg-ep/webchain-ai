@@ -26,11 +26,12 @@ import {
 } from "@/components/offer-page";
 import { Reveal } from "@/components/reveal";
 import { SectionBridge } from "@/components/section-bridge";
+import { OfferStructuredData } from "@/components/structured-data";
 import { siteConfig } from "@/config/site";
 import { Eye, MapPin, ShieldCheck, Sheet } from "lucide-react";
 import type { Metadata } from "next";
 
-const TITLE = "Admin and finance tasks, done for you";
+const TITLE = "Admin and Finance Automation, Done for You";
 const DESCRIPTION =
   "Hiring a purchase ledger clerk, credit controller or order processor? We take the repetitive part of the role off your plate, every day, inside Xero, Sage, QuickBooks, Excel and your inbox.";
 
@@ -217,6 +218,13 @@ const PRICING_POINTS = [
 export default function AutomationPage() {
   return (
     <OfferPage>
+      <OfferStructuredData
+        path="/automation"
+        name="Admin and finance automation"
+        serviceType="Business process automation"
+        description={DESCRIPTION}
+        audience="UK small and medium businesses"
+      />
       <OfferHero
         eyebrow="Done-for-you admin · UK businesses"
         title={

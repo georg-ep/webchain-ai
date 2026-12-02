@@ -26,13 +26,14 @@ import {
 } from "@/components/offer-page";
 import { Reveal } from "@/components/reveal";
 import { SectionBridge } from "@/components/section-bridge";
+import { OfferStructuredData } from "@/components/structured-data";
 import { siteConfig } from "@/config/site";
 import { selectedWorks } from "@/data/projects";
 import { ArrowUpRight, MonitorPlay } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const TITLE = "White-label AI and development for agencies";
+const TITLE = "White-Label AI Development for Agencies";
 const DESCRIPTION =
   "Your clients want AI agents, automations and integrations. We build them under your brand, with a live preview of every change and fixed quotes within 48 hours.";
 
@@ -135,6 +136,13 @@ const categoryName = (category: string) => category.split(" — ").pop() ?? cate
 export default function PartnersPage() {
   return (
     <OfferPage>
+      <OfferStructuredData
+        path="/partners"
+        name="White-label AI development for agencies"
+        serviceType="White-label software development"
+        description={DESCRIPTION}
+        audience="Digital, web and marketing agencies"
+      />
       <OfferHero
         eyebrow="White-label partners · UK agencies"
         title={

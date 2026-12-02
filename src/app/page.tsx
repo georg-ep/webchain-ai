@@ -1,4 +1,5 @@
 import { Faq } from "@/components/faq";
+import { HomeStructuredData } from "@/components/structured-data";
 import { FeaturedProjectCarousel } from "@/components/featured-project-carousel";
 import { AgentLoop } from "@/components/explainers/agent-loop";
 import { OrbMark } from "@/components/explainers/spark-orb";
@@ -38,13 +39,14 @@ export default function Home() {
       <SiteNav />
 
       <PageBackdrop />
+      <HomeStructuredData />
 
       <main id="top" className="relative overflow-x-clip">
         {/* ---------------- Hero ---------------- */}
         <section className="relative flex min-h-svh items-center px-6 pb-20 pt-28 lg:px-12">
           <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
-              <Reveal>
+              <Reveal immediate>
                 {/* The H1 carries the service and place for search; the slogan below
                     keeps the display type but is not the page's heading. */}
                 <h1 className="flex items-center gap-4">
@@ -55,7 +57,7 @@ export default function Home() {
                 </h1>
               </Reveal>
 
-              <Reveal delay={80}>
+              <Reveal immediate delay={80}>
                 <p className="mt-8 text-balance font-display text-[2.5rem] font-light leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
                   <span className="text-gradient">We build systems that </span>
                   <span className="text-spark">
@@ -67,7 +69,7 @@ export default function Home() {
                 </p>
               </Reveal>
 
-              <Reveal delay={160}>
+              <Reveal immediate delay={160}>
                 <p className="mt-9 max-w-xl text-lg font-light leading-relaxed text-ink-2 md:text-xl">
                   WebChain Studio designs autonomous systems that handle the thinking, so your
                   team can focus on the doing. Custom AI agents and architecture, engineered for
@@ -75,7 +77,7 @@ export default function Home() {
                 </p>
               </Reveal>
 
-              <Reveal delay={240}>
+              <Reveal immediate delay={240}>
                 <div className="mt-12 flex flex-wrap items-center gap-4">
                   <InquireModal>
                     <button className="btn-cta btn-sweep group inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3.5 text-sm font-medium text-surface-0">
@@ -104,7 +106,7 @@ export default function Home() {
                 </p>
               </Reveal>
 
-              <Reveal delay={320}>
+              <Reveal immediate delay={320}>
                 <dl className="mt-12 flex max-w-xl divide-x divide-line border-t border-line pt-8">
                   {PROOF.map(({ value, label }) => (
                     <div key={label} className="flex-1 pr-4 [&:not(:first-child)]:pl-5">
@@ -123,7 +125,7 @@ export default function Home() {
 
             {/* What "a system that thinks" means, drawn as the agent's loop.
                 Follows the copy on phones. */}
-            <Reveal delay={200} className="lg:col-span-6">
+            <Reveal immediate delay={200} className="lg:col-span-6">
               <AgentLoop />
             </Reveal>
           </div>

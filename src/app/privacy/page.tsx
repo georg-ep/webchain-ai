@@ -11,6 +11,16 @@ export const metadata: Metadata = {
   description:
     "How WebChain Studio collects, uses and protects your data when you visit this website or get in touch about an engagement.",
   alternates: { canonical: "/privacy" },
+  // Page-level openGraph so shares of this URL describe this page, not the home page.
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: "/privacy",
+    siteName: "WebChain Studio",
+    title: "Privacy Policy | WebChain Studio",
+    // Setting openGraph here drops the inherited file-based card, so name it.
+    images: ["/opengraph-image"],
+  },
 };
 
 export default function PrivacyPage() {

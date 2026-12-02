@@ -337,6 +337,23 @@
   --enter: 1;
 }
 
+/* Above the fold (Reveal immediate): same entrance, but CSS-driven from first
+   paint so it never waits on hydration. Ends on transform: none. */
+.reveal-now {
+  animation: reveal-in 0.9s var(--ease-out-expo) var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Landed: no transform left behind (see Reveal). */
 .reveal[data-entered="true"],
 .rise3[data-entered="true"] {
@@ -348,6 +365,10 @@
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .reveal-now {
+    animation: none;
   }
 
   *,

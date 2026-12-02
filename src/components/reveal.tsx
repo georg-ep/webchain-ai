@@ -10,6 +10,12 @@ type RevealProps = {
   delay?: number;
   /** Render as a different element when the parent is a grid/list. */
   as?: "div" | "li" | "section" | "span";
+  /**
+   * Above-the-fold content: play the entrance in CSS from first paint instead
+   * of waiting for hydration, so the hero (the LCP element) is never held
+   * invisible until the JavaScript arrives.
+   */
+  immediate?: boolean;
 };
 
 /**
@@ -17,7 +23,7 @@ type RevealProps = {
  * viewport. Falls back to visible content when IntersectionObserver is
  * unavailable, and is disabled entirely under prefers-reduced-motion (CSS).
  */
-export function Reveal({ children, className, delay = 0, as = "div" }: RevealProps) {
+export function Reveal({ children, className, delay = 0, as = "div", immediate = false }: RevealProps) {
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
   // Once the entrance has landed the transform is dropped entirely, so the
@@ -69,7 +75,7 @@ export function Reveal({ children, className, delay = 0, as = "div" }: RevealPro
   return (
     <Tag
       ref={ref as React.Ref<never>}
-      className={cn("reveal", className)}
+      className={cn(immediate ? "reveal-now" : "reveal", className)}
       data-visible={visible}
       data-entered={entered}
       onTransitionEnd={(event: React.TransitionEvent) => {

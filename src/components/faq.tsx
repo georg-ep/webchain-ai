@@ -22,7 +22,7 @@ export function Faq() {
             <h3 className="font-sans">
               <Accordion.Trigger className="flex w-full items-center justify-between gap-6 px-7 py-6 text-left transition-colors duration-300 hover:bg-surface-2/60 lg:px-9">
                 <span className="flex items-baseline gap-5">
-                  <span className="font-mono text-[10px] tracking-[0.2em] text-ink-4">
+                  <span aria-hidden className="font-mono text-[10px] tracking-[0.2em] text-ink-4">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="font-display text-lg text-ink transition-colors duration-300 md:text-xl">
@@ -35,7 +35,12 @@ export function Faq() {
               </Accordion.Trigger>
             </h3>
           </Accordion.Header>
-          <Accordion.Content className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down">
+          {/* forceMount keeps every answer in the server HTML (closed ones carry
+              display: none), so crawlers read the full FAQ and it matches
+              the FAQPage schema. Opening still animates; closing snaps shut. */}
+          <Accordion.Content
+            forceMount
+            className="overflow-hidden data-[state=closed]:hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down">
             <p className="max-w-3xl px-7 pb-7 pl-[4.15rem] pr-10 text-sm font-light leading-relaxed text-ink-2 lg:px-9 lg:pl-[4.65rem]">
               {answer}
             </p>

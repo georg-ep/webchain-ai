@@ -100,7 +100,7 @@ export function OfferHero({
     <section className="relative px-6 pb-20 pt-32 lg:flex lg:min-h-svh lg:items-center lg:px-12 lg:pt-28">
       <div className="relative mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-6">
-          <Reveal>
+          <Reveal immediate>
             <div className="flex items-center gap-4">
               <span className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
               <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-3">
@@ -109,19 +109,19 @@ export function OfferHero({
             </div>
           </Reveal>
 
-          <Reveal delay={80}>
+          <Reveal immediate delay={80}>
             <h1 className="mt-8 text-balance font-display text-[2.25rem] leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[2.75rem] xl:text-[3.25rem]">
               {title}
             </h1>
           </Reveal>
 
-          <Reveal delay={160}>
+          <Reveal immediate delay={160}>
             <div className="mt-8 max-w-xl text-lg font-light leading-relaxed text-ink-2 md:text-xl">
               {lede}
             </div>
           </Reveal>
 
-          <Reveal delay={240}>
+          <Reveal immediate delay={240}>
             <div className="mt-10 flex flex-wrap items-center gap-4">{actions}</div>
             <p className="mt-5 font-mono text-[10px] uppercase leading-relaxed tracking-[0.2em] text-ink-4">
               {note}
@@ -129,7 +129,7 @@ export function OfferHero({
           </Reveal>
         </div>
 
-        <Reveal delay={200} className="lg:col-span-6">
+        <Reveal immediate delay={200} className="lg:col-span-6">
           {aside}
         </Reveal>
       </div>
