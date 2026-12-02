@@ -10,14 +10,14 @@ const PHASES = [
     phase: "PHASE I",
     numeral: "01",
     title: "Map the work",
-    body: "Every step sorted: fixed rules, or AI judgement.",
+    body: "We sit with your team and sort every step: rules, or AI.",
     Visual: MapScene,
   },
   {
     phase: "PHASE II",
     numeral: "02",
     title: "Prototype and test",
-    body: "Models scored against known answers. The best one wins.",
+    body: "A working prototype, scored against known answers.",
     Visual: PrototypeScene,
   },
   {
@@ -30,8 +30,8 @@ const PHASES = [
   {
     phase: "PHASE IV",
     numeral: "04",
-    title: "Launch and monitor",
-    body: "Watched live in production, with quality drift caught early.",
+    title: "Launch and hand over",
+    body: "Live, monitored and yours to own.",
     Visual: ScaleScene,
   },
 ] as const;

@@ -29,8 +29,8 @@ const organization = {
   },
   image: `${siteConfig.url}/opengraph-image`,
   description:
-    "WebChain Studio is an AI systems studio that designs and builds custom AI agents, workflow automation and autonomous software, so businesses can automate the decisions their teams currently make by hand.",
-  slogan: "We build systems that think, not just software that executes.",
+    "WebChain Studio is a forward-deployed AI consultancy. Its consultants embed with client engineering teams to design, build and ship custom AI agents, workflow automation and LLM features.",
+  slogan: "AI consultants, embedded in your team.",
   foundingDate: "2024",
   ...(siteConfig.email ? { email: siteConfig.email } : {}),
   areaServed: [
@@ -74,7 +74,7 @@ const website = {
   alternateName: siteConfig.alternateNames,
   url: siteConfig.url,
   description:
-    "The AI systems studio engineering custom AI agents, workflow automation and autonomous software for businesses.",
+    "The forward-deployed AI consultancy building custom AI agents and workflow automation with your team.",
   inLanguage: "en",
   publisher: { "@id": `${siteConfig.url}/#organization` },
 };

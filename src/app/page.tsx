@@ -141,14 +141,14 @@ export default function Home() {
               <Reveal className="lg:col-span-5">
                 <SectionLabel>The Shift</SectionLabel>
                 <h2 className="mt-7 font-display text-3xl leading-[1.14] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-                  What changes when{" "}
-                  <span className="text-ink-3">AI agents handle the routine work.</span>
+                  What changes for your team{" "}
+                  <span className="text-ink-3">when AI takes the routine work.</span>
                 </h2>
               </Reveal>
               <Reveal delay={100} className="lg:col-span-6 lg:col-start-7 lg:self-end">
                 <p className="max-w-xl text-[15px] font-light leading-relaxed text-ink-2">
                   Work arrives faster than people can sort it, so anything unusual waits. The
-                  same process, before and after we rebuild it.
+                  same process, before and after we work on it.
                 </p>
               </Reveal>
             </div>
@@ -242,11 +242,11 @@ export default function Home() {
                 <Reveal>
                   <SectionLabel>Process</SectionLabel>
                   <h2 id="process-heading" className="mt-7 font-display text-3xl tracking-[-0.02em] text-ink md:text-4xl">
-                    How we build AI agents
+                    How an engagement works
                   </h2>
                   <p className="mt-6 max-w-sm text-sm font-light leading-relaxed text-ink-3">
-                    Four steps. Each one is tested before the next begins, so nothing reaches
-                    your team unproven.
+                    Four steps, working inside your team. Each one is proven before the next
+                    begins.
                   </p>
 
                   {/* Phase rail: four steps, drawn rather than spelled out */}
@@ -321,14 +321,14 @@ export default function Home() {
           <Reveal className="relative mx-auto max-w-4xl">
             <OrbMark className="mx-auto mb-8" />
             <h2 className="font-display text-4xl leading-[1.08] tracking-[-0.03em] text-ink md:text-6xl lg:text-7xl">
-              <span className="text-gradient">Ready to put AI agents</span>{" "}
+              <span className="text-gradient">Ready to put AI to work</span>{" "}
               <br />
-              <span className="text-ink-3">to work?</span>
+              <span className="text-ink-3">in your team?</span>
             </h2>
 
             <p className="mx-auto mt-8 max-w-md text-lg font-light leading-relaxed text-ink-2">
-              Thirty minutes. We map which of your workflows an agent can run, and tell you
-              straight if it can&apos;t.
+              Thirty minutes with a consultant. We map where AI would pay off in your team,
+              and tell you straight where it won&apos;t.
             </p>
 
             <div className="mt-12 flex flex-col items-center gap-8">

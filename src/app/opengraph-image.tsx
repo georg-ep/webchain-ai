@@ -7,14 +7,14 @@ import { ogCard } from "@/lib/og-card";
  * crawlers render, so shared links had no image at all.
  */
 export const alt =
-  "WebChain Studio — custom AI agents, workflow automation and autonomous software";
+  "WebChain Studio — forward-deployed AI consultancy: AI agents and workflow automation";
 export { contentType, size } from "@/lib/og-card";
 
 export default function OpengraphImage() {
   return ogCard({
-    headline: "We build systems that think,",
-    muted: "not just software that executes.",
+    headline: "AI consultants,",
+    muted: "embedded in your team.",
     blurb:
-      "Custom AI architecture and autonomous systems that automate the decisions your team is stuck making by hand.",
+      "A forward-deployed AI consultancy. We build and ship AI agents and automation with your engineers.",
   });
 }

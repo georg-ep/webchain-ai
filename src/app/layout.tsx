@@ -42,8 +42,9 @@ export const metadata: Metadata = {
   applicationName: siteConfig.name,
   category: "technology",
   keywords: [
-    "AI systems studio",
-    "AI studio",
+    "AI consultancy",
+    "forward-deployed AI consultancy",
+    "applied AI",
     "custom AI agents",
     "AI agents",
     "autonomous systems",

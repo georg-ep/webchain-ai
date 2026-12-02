@@ -32,7 +32,7 @@ export const siteConfig = {
    */
   alternateNames: ["WebChain", "WebChain Labs", "WebChain Labs Ltd"],
   description:
-    "WebChain Studio engineers custom AI agents, workflow automation and autonomous software.",
+    "WebChain Studio is a forward-deployed AI consultancy building AI agents and workflow automation inside your team.",
   url: SITE_URL,
   /** Published in structured data, so it is omitted rather than guessed. */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL,
