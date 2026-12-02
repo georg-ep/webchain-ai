@@ -51,7 +51,7 @@ export default function Home() {
                 <p className="flex items-center gap-4">
                   <span aria-hidden className="h-px w-10 bg-gradient-to-r from-ink-4 to-transparent" />
                   <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-ink-3">
-                    AI agent development · London &amp; Dubai
+                    Applied AI consultancy · London &amp; Dubai
                   </span>
                 </p>
               </Reveal>
@@ -68,8 +68,8 @@ export default function Home() {
 
               <Reveal immediate delay={160}>
                 <p className="mt-9 max-w-xl text-lg font-light leading-relaxed text-ink-2 md:text-xl">
-                  We build AI agents and workflow automation that read, decide and act inside
-                  the tools you already use, with a person in the loop where it matters.
+                  We work alongside your engineers to build AI agents and workflow automation,
+                  ship them to production and hand them over to your team.
                 </p>
               </Reveal>
 

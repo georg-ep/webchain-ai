@@ -30,7 +30,7 @@ const geistMono = Geist_Mono({
 // brand itself, so the descriptor spends its characters on services.
 const TITLE = "WebChain Studio | Custom AI Agents & Automation, London & Dubai";
 const DESCRIPTION =
-  "WebChain Studio engineers custom AI agents, workflow automation and autonomous software for production. Dubai & London. Book a free architecture call.";
+  "WebChain Studio is an applied AI consultancy building custom AI agents and workflow automation with your engineers, shipped to production. London & Dubai.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
